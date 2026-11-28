@@ -9,7 +9,7 @@
           "label": "Free Boosters",
           "amount": "",
           "posted_at": "2026-11-28T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/sXKBOKyU9MU",
           "last_status": "ok"
@@ -19,7 +19,7 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2026-11-28T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/Mjil8Xsl7Ss",
           "last_status": "ok"
@@ -29,9 +29,19 @@
           "label": "Free Perks",
           "amount": "",
           "posted_at": "2026-11-28T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/LvAYV3u5m3E",
+          "last_status": "ok"
+        },
+        {
+          "url": "https://launch.matchmasters.com/l/p/mMP1JlnBP-4",
+          "label": "Free Stickers",
+          "amount": "",
+          "posted_at": "2026-11-28T12:00",
+          "checked_at": "2026-11-28T19:59",
+          "source": "official gift link",
+          "source_url": "https://launch.matchmasters.com/l/p/mMP1JlnBP-4",
           "last_status": "ok"
         }
       ]
@@ -44,7 +54,7 @@
           "label": "Free Booster",
           "amount": "",
           "posted_at": "2026-11-27T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/viqtPbtlKzg",
           "last_status": "ok"
@@ -54,7 +64,7 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2026-11-27T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/BFBILu8F5Wc",
           "last_status": "ok"
@@ -69,7 +79,7 @@
           "label": "Free Booster",
           "amount": "",
           "posted_at": "2026-11-26T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/H0O3msBOJyc",
           "last_status": "ok"
@@ -79,7 +89,7 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-11-26T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/DMRyuEnQXVc",
           "last_status": "ok"
@@ -89,7 +99,7 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-11-26T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/em4JjeXO1Mg",
           "last_status": "ok"
@@ -99,7 +109,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-11-26T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/j3rn3dKMnzA",
           "last_status": "ok"
@@ -114,7 +124,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-11-25T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/AbZ7xXjcTIo",
           "last_status": "ok"
@@ -124,7 +134,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-11-25T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/q-K1RCoR-pg",
           "last_status": "ok"
@@ -134,7 +144,7 @@
           "label": "Free Spin",
           "amount": "",
           "posted_at": "2026-11-25T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/VvGbE5s8mGE",
           "last_status": "ok"
@@ -144,7 +154,7 @@
           "label": "Free Booster",
           "amount": "",
           "posted_at": "2026-11-25T12:00",
-          "checked_at": "2026-11-28T09:16",
+          "checked_at": "2026-11-28T19:59",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/u2VcEaawdsM",
           "last_status": "ok"
@@ -152,5 +162,5 @@
       ]
     }
   ],
-  "updated": "2026-11-28T09:16"
+  "updated": "2026-11-28T19:59"
 }
