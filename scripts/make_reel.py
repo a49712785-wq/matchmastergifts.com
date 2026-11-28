@@ -74,7 +74,15 @@ def active_links(today_only=False):
         # the site said 3 new today (count drift, flagged repeatedly Nov 7-17).
         if today_only and day.get("date", "") != today_str:
             continue
-        for l in day.get("links", []):
+        day_links = day.get("links", [])
+        if today_only:
+            # Breaking-mode fix (2026-11-28): a late-day rebuild must surface
+            # the LATEST drops first. Oldest-first + the MAX_REWARDS cap
+            # re-shipped the already-posted morning set and hid the newest
+            # links (Nov 28 23:50: first 4 were the 20:00 set, the 2 new
+            # Free Stickers drops fell outside the cap).
+            day_links = list(reversed(day_links))
+        for l in day_links:
             # Honesty fix (2026-10-08): last_status=ok only means the URL
             # still resolves at its last recheck — it does NOT mean the
             # link is still claimable. build.py treats links past the
