@@ -379,6 +379,14 @@ def build():
 <section class="intro"><h2>What are Match Masters free gifts?</h2>
 <p>Match Masters free gifts are reward links the game maker publishes on its official Facebook page and WhatsApp channel — most days. Each link gives you something free in-game: coins, boosters, stickers, perks, or spins. Tap one on the phone or tablet where Match Masters is installed and the reward lands in your account.</p>
 <p>The catch: every link expires about 3 days after it is issued, and each can be claimed only once per account. That is why this page exists — we check the official posts every morning, verify each link, and publish only the ones that pass, stamped with the exact time they were checked. Dead links are removed automatically, so what you see here is always the live batch — newest drops first, every card stamped with its day and check time.</p></section>
+<section><h2 class="sec">What each gift is for</h2>
+<p>Every card on this page prints its reward. Here is what each one actually does for you in the game:</p>
+<p><b>🪙 Coins</b> — the main currency. Coins pay for equipping boosters, entering tournaments and events, buying sticker packs, and extra Lucky Spins. Booster purchases are the biggest drain for most players. <a href="/free-coins/" style="color:var(--acc)">Free coins guide →</a></p>
+<p><b>🚀 Boosters</b> — your in-match power-ups, in five tiers from Bronze to Legendary, plus seasonal Special Edition variants. A booster can flip a losing board — which is why the best ones are worth saving for ranked matches and tournaments. <a href="/free-boosters/" style="color:var(--acc)">Free boosters guide →</a></p>
+<p><b>🃏 Stickers</b> — collectibles that fill album pages. Finishing a page pays boosters, coins and chests; finishing a whole album pays a mega bundle. Duplicates are never wasted — they feed the Duplicates Bar or trade to teammates. <a href="/free-stickers/" style="color:var(--acc)">Free stickers guide →</a></p>
+<p><b>✨ Perks</b> — pre-match advantages you equip alongside a booster, like Extra Moves or a Bomb. The right perk paired with the right booster wins close matches.</p>
+<p><b>🎡 Spins</b> — turns on the Lucky Spin wheel, which pays coins, boosters and sticker packs. One free spin a day comes from the game itself; gift links add more.</p>
+<p><b>🔑 Reward keys</b> — a different system from links: short typed codes you paste into the Masters Market hub. They pay coins, boosters, stickers or perks, and they drop irregularly in livestreams and social posts. <a href="/reward-keys/" style="color:var(--acc)">Working reward keys →</a></p></section>
 <h2 class="sec">Previous days — expired links</h2>
 {prev_blocks if prev_blocks else '<p style="color:var(--mut);font-size:.9rem">Archive builds up as we publish daily.</p>'}
 <section style="margin-top:34px"><h2>\U0001f4da Match Masters guides</h2>
@@ -391,6 +399,7 @@ def build():
 <a href="/best-boosters/" style="background:var(--card);border:1px solid #334155;border-radius:12px;padding:14px 16px;color:#fff;text-decoration:none;display:block"><b>Best Boosters Ranked</b><br><span style="color:var(--mut);font-size:.88rem">Top 10 ranked, best by mode, best value &amp; which to save</span></a>
 <a href="/tournaments/" style="background:var(--card);border:1px solid #334155;border-radius:12px;padding:14px 16px;color:#fff;text-decoration:none;display:block"><b>Tournaments Guide</b><br><span style="color:var(--mut);font-size:.88rem">Knockout brackets, prizes, booster picks &amp; winning strategy</span></a>
 <a href="/free-vs-buying/" style="background:var(--card);border:1px solid #334155;border-radius:12px;padding:14px 16px;color:#fff;text-decoration:none;display:block"><b>Free vs Buying Coins</b><br><span style="color:var(--mut);font-size:.88rem">Is paying worth it? Real prices, the coin math &amp; the honest verdict</span></a>
+<a href="/team-play/" style="background:var(--card);border:1px solid #334155;border-radius:12px;padding:14px 16px;color:#fff;text-decoration:none;display:block"><b>Team Play Guide</b><br><span style="color:var(--mut);font-size:.88rem">Join a team, trade stickers &amp; earn team rewards</span></a>
 </div></section>
 <div class="faq"><h2>Questions, answered honestly</h2>{faq_html}</div>
 </div></main>
@@ -531,6 +540,12 @@ def render_booster(b, siblings):
         {"@type": "Question", "name": q,
          "acceptedAnswer": {"@type": "Answer", "text": _ans_text(a)}} for q, a in b["faq"]]}
     get_html = "\n".join(f"<li>{esc(x)}</li>" for x in b["how_to_get"])
+    tips_html = ""
+    if b.get("tips"):
+        tips_html = ('<h2>How to use ' + esc(b['name']) + ' well</h2>'
+                     '<div class="src"><ul>' +
+                     "\n".join(f"<li>{esc(t)}</li>" for t in b["tips"]) +
+                     "</ul></div>")
     sib_html = "\n".join(
         f'<a href="/{s["slug"]}/"><b>{esc(s["name"])}</b><br><span>{s["tier_emoji"]} {esc(s["tier"])} booster guide</span></a>'
         for s in siblings)
@@ -593,6 +608,7 @@ def render_booster(b, siblings):
 <p>Also check <a href="/">today's verified gift links</a> every morning — booster drops land there whenever the game publishes them.</p>
 <h2>Best perk combo</h2>
 <p>{b['perk_combo']}</p>
+{tips_html}
 <h2>{esc(b['name'])} — FAQ</h2>
 {faq_html}
 <div class="xlink">🚀 <a href="/free-boosters/">All booster tiers explained</a> · 🪙 <a href="/free-coins/">Free coins guide</a> · 🎁 <a href="/">Today's gifts</a></div>
@@ -628,6 +644,10 @@ KEYS_FAQ = [
      "No — every single one is a scam. Real keys are short words dropped on official channels. Any site promising 'unlimited keys', asking for your password, or making you complete surveys to 'unlock' a code is trying to steal your account or install malware. Only redeem keys through the game app or the official Market hub."),
     ("Do reward keys work in my country?",
      "Almost always yes. Like gift links, a small number can be region-locked by the game maker, but most keys work everywhere."),
+    ("Do reward keys expire faster than gift links?",
+     "Usually yes. Livestream keys are the fastest to die — sometimes within hours, or when the redemption cap fills. Keys from social posts usually last a few days. Gift links, by comparison, last about 3 days from issue. Either way, the rule is the same: use a new key the day you see it."),
+    ("Can I redeem a reward key on a computer?",
+     "Yes — the official Match Masters web hub works on your phone or computer. Open the hub, tap the 'Reward Keys' card, sign in with the QR code from your game app, paste the key and hit redeem. The reward lands in your game account either way."),
     ("Why are there no keys listed right now?",
      "Because we only publish keys we've actually seen on official channels — and keys don't drop every day. An empty list means no verified live key exists at this moment, not that we're hiding any. Check back; the page updates whenever a new key is spotted."),
 ]
@@ -778,6 +798,15 @@ def build_keys_page():
 <div><b>🔑 Reward keys</b> — typed codes. Copy the code, paste it into the hub's Reward Keys section yourself. Drop irregularly — livestreams, social posts, events.</div>
 <div><b>🏷️ Promo codes</b> — checkout discounts for purchases. A different thing entirely; not game rewards.</div>
 </div>
+<h2>What can a key give you?</h2>
+<p>Every key pays one reward. The key itself never says which one in advance — the game shows it when you redeem — but it is always one of the same four things gift links pay:</p>
+<div class="vs">
+<div><b>🪙 Coins</b> — the main currency: equip boosters, enter tournaments, buy sticker packs and extra Lucky Spins.</div>
+<div><b>🚀 Boosters</b> — in-match power-ups, from Bronze up to Legendary. A key that pays a Diamond or Legendary booster is the best outcome there is.</div>
+<div><b>🃏 Stickers</b> — usually a sticker pack toward album completion. Packs from keys can contain the stickers you are missing.</div>
+<div><b>✨ Perks</b> — pre-match advantages like Extra Moves, equipped alongside a booster for the next match.</div>
+</div>
+<p>One honest note: a key never pays real money or a "promo code" discount — those are different things, and any site promising cash or checkout codes from a Match Masters key is running a scam.</p>
 <h2>Where new keys come from</h2>
 <p>The game's official Facebook and Instagram posts (sometimes the key is hidden inside the post image), livestreams, the official Discord server, and the WhatsApp channel. Livestream keys are the fastest to die — sometimes within hours or when the redemption cap fills. We watch all of these and publish verified keys at the top of this page.</p>
 <div class="warn">⚠️ <b>Code generators are scams.</b> Any site promising "unlimited keys", asking for your password, or making you complete surveys to "unlock" a code is trying to steal your account. Real keys are short words dropped on official channels — and you only ever redeem them in the game app or the official Market hub.</div>
@@ -822,6 +851,7 @@ def build_sitemap(booster_slugs):
         ("/best-boosters/", "monthly", "0.7"),
         ("/tournaments/", "monthly", "0.7"),
         ("/free-vs-buying/", "monthly", "0.7"),
+        ("/team-play/", "monthly", "0.7"),
         ("/methodology/", "monthly", "0.6"),
         ("/about/", "yearly", "0.4"),
         ("/contact/", "yearly", "0.3"),

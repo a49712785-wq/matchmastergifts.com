@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_PAGES = ["free-coins/index.html", "free-boosters/index.html", "how-to-redeem/index.html"]
 
 LD_RE = re.compile(
-    r'<script type="application/ld\+json">\{"@context":"https://schema\.org","@type":"FAQPage".*?</script>',
+    r'<script type="application/ld\+json">\{"@context":\s*"https://schema\.org",\s*"@type":\s*"FAQPage".*?</script>',
     re.S,
 )
 DETAILS_RE = re.compile(r"<details><summary>(.*?)</summary>(.*?)</details>", re.S)
