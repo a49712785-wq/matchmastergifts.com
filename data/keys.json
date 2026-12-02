@@ -1,6 +1,16 @@
 {
   "keys": [
     {
+      "key": "DISCORDFROG",
+      "reward": "Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-02T12:00",
+      "spotted_at": "2026-12-02T23:57",
+      "status": "active",
+      "notes": "Checked Dec 2. Keys can cap out without notice."
+    },
+    {
       "key": "young",
       "reward": "Booster Box",
       "source": "official reward key",
@@ -171,5 +181,5 @@
       "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
     }
   ],
-  "updated": "2026-12-02T17:54"
+  "updated": "2026-12-02T23:57"
 }
