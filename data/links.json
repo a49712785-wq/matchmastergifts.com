@@ -2,6 +2,21 @@
   "_note": "Daily data file. The collector script appends a new day object each morning with links found on official Match Masters posts. Expired days (>3 days) are dropped at build time.",
   "days": [
     {
+      "date": "2026-12-05",
+      "links": [
+        {
+          "url": "https://launch.matchmasters.com/l/p/WopPpgE-Mbs",
+          "label": "Free Stickers",
+          "amount": "",
+          "posted_at": "2026-12-05T12:00",
+          "checked_at": "2026-12-05T14:04",
+          "source": "official gift link",
+          "source_url": "https://launch.matchmasters.com/l/p/WopPpgE-Mbs",
+          "last_status": "ok"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "links": [
         {
@@ -9,7 +24,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-04T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/nItwjCgjlAM",
           "last_status": "ok"
@@ -24,7 +39,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-03T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/B4rW_XDpfrY",
           "last_status": "ok"
@@ -34,7 +49,7 @@
           "label": "Free Boosters",
           "amount": "",
           "posted_at": "2026-12-03T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/OCEgo0Uyzuo",
           "last_status": "ok"
@@ -44,7 +59,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-03T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/_Iq1ydPI8ZE",
           "last_status": "ok"
@@ -59,7 +74,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-02T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/b2Qnx9YRfwk",
           "last_status": "ok"
@@ -69,7 +84,7 @@
           "label": "Free Boosters",
           "amount": "",
           "posted_at": "2026-12-02T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/Ja-azV_gy18",
           "last_status": "ok"
@@ -79,7 +94,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-02T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/X0AMnBnKNkQ",
           "last_status": "ok"
@@ -89,48 +104,13 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-02T12:00",
-          "checked_at": "2026-12-05T09:12",
+          "checked_at": "2026-12-05T14:04",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/l99nOTXB-FA",
           "last_status": "ok"
         }
       ]
-    },
-    {
-      "date": "2026-12-01",
-      "links": [
-        {
-          "url": "https://launch.matchmasters.com/l/p/gm7irehn48M",
-          "label": "Free Coins",
-          "amount": "",
-          "posted_at": "2026-12-01T12:00",
-          "checked_at": "2026-12-05T09:12",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/gm7irehn48M",
-          "last_status": "ok"
-        },
-        {
-          "url": "https://launch.matchmasters.com/l/p/ScNlwYHTIlg",
-          "label": "Free Stickers",
-          "amount": "",
-          "posted_at": "2026-12-01T12:00",
-          "checked_at": "2026-12-05T09:12",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/ScNlwYHTIlg",
-          "last_status": "ok"
-        },
-        {
-          "url": "https://launch.matchmasters.com/l/p/2A3tDo_eGPc",
-          "label": "Free Perks",
-          "amount": "",
-          "posted_at": "2026-12-01T12:00",
-          "checked_at": "2026-12-05T09:12",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/2A3tDo_eGPc",
-          "last_status": "ok"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-05T09:12"
+  "updated": "2026-12-05T14:04"
 }
