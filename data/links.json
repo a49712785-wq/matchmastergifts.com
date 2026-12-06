@@ -9,7 +9,7 @@
           "label": "Free Coins & Social Solo",
           "amount": "",
           "posted_at": "2026-12-06T12:00",
-          "checked_at": "2026-12-07T00:01",
+          "checked_at": "2026-12-07T04:03",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/v_y8nkorf2U",
           "last_status": "ok"
@@ -19,7 +19,7 @@
           "label": "Free Perks",
           "amount": "",
           "posted_at": "2026-12-06T12:00",
-          "checked_at": "2026-12-07T00:01",
+          "checked_at": "2026-12-07T04:03",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/5-8vKVz2Q7I",
           "last_status": "ok"
@@ -29,9 +29,19 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-06T12:00",
-          "checked_at": "2026-12-07T00:01",
+          "checked_at": "2026-12-07T04:03",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/smHAubfBS3Q",
+          "last_status": "ok"
+        },
+        {
+          "url": "https://launch.matchmasters.com/l/p/Ms7sZigB4gU",
+          "label": "Free Gift",
+          "amount": "",
+          "posted_at": "2026-12-06T12:00",
+          "checked_at": "2026-12-07T04:03",
+          "source": "official gift link",
+          "source_url": "https://launch.matchmasters.com/l/p/Ms7sZigB4gU",
           "last_status": "ok"
         }
       ]
@@ -44,7 +54,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-05T12:00",
-          "checked_at": "2026-12-07T00:01",
+          "checked_at": "2026-12-07T04:03",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/WopPpgE-Mbs",
           "last_status": "ok"
@@ -54,7 +64,7 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2026-12-05T12:00",
-          "checked_at": "2026-12-07T00:01",
+          "checked_at": "2026-12-07T04:03",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/WR6jYVG7-dw",
           "last_status": "ok"
@@ -69,7 +79,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-04T12:00",
-          "checked_at": "2026-12-07T00:01",
+          "checked_at": "2026-12-07T04:03",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/nItwjCgjlAM",
           "last_status": "ok"
@@ -77,5 +87,5 @@
       ]
     }
   ],
-  "updated": "2026-12-07T00:01"
+  "updated": "2026-12-07T04:03"
 }
