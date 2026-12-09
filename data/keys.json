@@ -1,6 +1,16 @@
 {
   "keys": [
     {
+      "key": "DiscordUFO",
+      "reward": "Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-09T12:00",
+      "spotted_at": "2026-12-10T00:06",
+      "status": "active",
+      "notes": "Checked Dec 9. Keys can cap out without notice."
+    },
+    {
       "key": "Yulempics",
       "reward": "Booster Shield",
       "source": "official reward key",
@@ -191,5 +201,5 @@
       "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
     }
   ],
-  "updated": "2026-12-09T09:18"
+  "updated": "2026-12-10T00:06"
 }
