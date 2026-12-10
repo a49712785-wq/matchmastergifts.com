@@ -9,9 +9,19 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-09T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/-Ilgmq9PMu8",
+          "last_status": "ok"
+        },
+        {
+          "url": "https://launch.matchmasters.com/l/p/ubzVpH1dI7g",
+          "label": "Free Coins",
+          "amount": "",
+          "posted_at": "2026-12-10T12:00",
+          "checked_at": "2026-12-10T17:52",
+          "source": "official gift link",
+          "source_url": "https://launch.matchmasters.com/l/p/ubzVpH1dI7g",
           "last_status": "ok"
         }
       ]
@@ -24,7 +34,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-09T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/QW4RWqevUmc",
           "last_status": "ok"
@@ -34,7 +44,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-09T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/vw1B5dPFK3Y",
           "last_status": "ok"
@@ -49,7 +59,7 @@
           "label": "Free Boosters",
           "amount": "",
           "posted_at": "2026-12-07T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/5mpnUwrJDAA",
           "last_status": "ok"
@@ -59,7 +69,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-07T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/VABVIg7pfUI",
           "last_status": "ok"
@@ -69,7 +79,7 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2026-12-08T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/pjG50PBaZYQ",
           "last_status": "ok"
@@ -79,7 +89,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-08T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/azFukMnp4yk",
           "last_status": "ok"
@@ -89,7 +99,7 @@
           "label": "Free Perks",
           "amount": "",
           "posted_at": "2026-12-08T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/J7VuHDUsTAw",
           "last_status": "ok"
@@ -104,7 +114,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-07T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/tZiuL3Wy84c",
           "last_status": "ok"
@@ -114,7 +124,7 @@
           "label": "Free Perks",
           "amount": "",
           "posted_at": "2026-12-07T12:00",
-          "checked_at": "2026-12-10T09:15",
+          "checked_at": "2026-12-10T17:52",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/v-qQDggqtco",
           "last_status": "ok"
@@ -122,5 +132,5 @@
       ]
     }
   ],
-  "updated": "2026-12-10T09:15"
+  "updated": "2026-12-10T17:52"
 }
