@@ -37,7 +37,21 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = __import__("pathlib").Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "links.json"
-PKT = timezone(timedelta(hours=5))
+PKT = timezone(timedelta(hours=5))   # legacy stamp zone only
+UTC = timezone.utc
+
+def now_utc():
+    return datetime.now(UTC)
+
+def iso_z(dt):
+    return dt.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def parse_posted(v):
+    """--posted-at: ISO instant; naive values are read as UTC."""
+    dt = datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=UTC)
+    return dt.astimezone(UTC)
 
 SOURCES = [
     "https://www.facebook.com/MatchMastersGame",   # primary
@@ -81,7 +95,7 @@ def load():
 
 
 def save(data):
-    data["updated"] = datetime.now(PKT).strftime("%Y-%m-%dT%H:%M")
+    data["updated"] = iso_z(now_utc())
     DATA.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
@@ -106,22 +120,20 @@ def cmd_add(a):
         print("REFUSED — link does not resolve on the official link domain. Not published.")
         return 2
     try:
-        posted = datetime.fromisoformat(a.posted_at)
+        posted = parse_posted(a.posted_at)
     except ValueError:
-        print("bad --posted-at (use ISO like 2026-09-28T09:00)."); return 3
-    if posted.tzinfo is None:
-        posted = posted.replace(tzinfo=PKT)
-    now = datetime.now(PKT)
+        print("bad --posted-at (use ISO like 2026-09-28T09:00Z)."); return 3
+    now = now_utc()
     entry = {
         "url": url,
         "label": a.label,
         "amount": a.amount or "",
-        "posted_at": posted.astimezone(PKT).strftime("%Y-%m-%dT%H:%M"),
-        "checked_at": now.strftime("%Y-%m-%dT%H:%M"),
+        "posted_at": iso_z(posted),
+        "checked_at": iso_z(now),
         "source": a.source or "official post",
         "source_url": a.source_url or "",
     }
-    day_key = now.strftime("%Y-%m-%d")
+    day_key = posted.strftime("%Y-%m-%d")   # UTC drop day
     days = data.setdefault("days", [])
     bucket = next((d for d in days if d.get("date") == day_key), None)
     if bucket is None:
@@ -136,19 +148,19 @@ def cmd_add(a):
 
 def cmd_recheck(_a):
     data = load()
-    now = datetime.now(PKT)
+    now = now_utc()
     cutoff = now - timedelta(days=3)
     changed = 0
     for d in data.get("days", []):
         try:
-            day_dt = datetime.fromisoformat(d.get("date", "")).replace(tzinfo=PKT)
+            day_dt = datetime.fromisoformat(d.get("date", "")).replace(tzinfo=UTC)
         except ValueError:
             continue
         if day_dt < cutoff - timedelta(days=4):
             continue
         for l in d.get("links", []):
             ok, final, status = liveness_check(l["url"])
-            l["checked_at"] = now.strftime("%Y-%m-%dT%H:%M")
+            l["checked_at"] = iso_z(now)
             l["last_status"] = "ok" if ok else f"dead ({status})"
             changed += 1
             print(f"{'OK  ' if ok else 'DEAD'} {l.get('label')} — {status}")
@@ -177,7 +189,7 @@ def load_keys():
 
 
 def save_keys(data):
-    data["updated"] = datetime.now(PKT).strftime("%Y-%m-%dT%H:%M")
+    data["updated"] = iso_z(now_utc())
     KEYS_DATA.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
@@ -198,19 +210,17 @@ def cmd_add_key(a):
         print(f"DUPLICATE — key '{code}' already tracked. Skipped.")
         return 1
     try:
-        posted = datetime.fromisoformat(a.posted_at)
+        posted = parse_posted(a.posted_at)
     except ValueError:
-        print("bad --posted-at (use ISO like 2026-09-28T09:00)."); return 3
-    if posted.tzinfo is None:
-        posted = posted.replace(tzinfo=PKT)
-    now = datetime.now(PKT)
+        print("bad --posted-at (use ISO like 2026-09-28T09:00Z)."); return 3
+    now = now_utc()
     entry = {
         "key": code,
         "reward": a.reward or "",
         "source": a.source or "official post",
         "source_url": a.source_url or "",
-        "posted_at": posted.astimezone(PKT).strftime("%Y-%m-%dT%H:%M"),
-        "spotted_at": now.strftime("%Y-%m-%dT%H:%M"),
+        "posted_at": iso_z(posted),
+        "spotted_at": iso_z(now),
         "status": "active",
         "notes": a.notes or "",
     }
@@ -225,14 +235,14 @@ def cmd_expire_keys(_a):
     keys often within hours — the daily agent should expire those manually
     when the source says so)."""
     data = load_keys()
-    now = datetime.now(PKT)
+    now = now_utc()
     cutoff = now - timedelta(days=7)
     changed = 0
     for k in data.get("keys", []):
         if k.get("status") != "active":
             continue
         try:
-            posted = datetime.fromisoformat(k.get("posted_at", "")).replace(tzinfo=PKT)
+            posted = parse_posted(k.get("posted_at", ""))
         except ValueError:
             continue
         if posted < cutoff:
@@ -254,7 +264,7 @@ def main():
     p.add_argument("--amount", default="", help='e.g. "500"')
     p.add_argument("--source", default="official Facebook post")
     p.add_argument("--source-url", default="")
-    p.add_argument("--posted-at", required=True, help="ISO, e.g. 2026-09-28T09:00")
+    p.add_argument("--posted-at", required=True, help="ISO instant, e.g. 2026-09-28T09:00Z (naive = UTC)")
     p.set_defaults(fn=cmd_add)
 
     p = sub.add_parser("recheck", help="re-verify links in window")
@@ -268,7 +278,7 @@ def main():
     p.add_argument("--reward", default="", help='e.g. "500 coins"')
     p.add_argument("--source", default="official post")
     p.add_argument("--source-url", default="")
-    p.add_argument("--posted-at", required=True, help="ISO, e.g. 2026-09-28T09:00")
+    p.add_argument("--posted-at", required=True, help="ISO instant, e.g. 2026-09-28T09:00Z (naive = UTC)")
     p.add_argument("--notes", default="", help='e.g. "livestream key, may cap out"')
     p.set_defaults(fn=cmd_add_key)
 

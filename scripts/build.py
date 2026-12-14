@@ -11,7 +11,43 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "links.json"
 OUT = ROOT / "index.html"
-PKT = timezone(timedelta(hours=5))
+PKT = timezone(timedelta(hours=5))   # legacy stamp zone only
+UTC = timezone.utc
+
+def now_utc():
+    """Build clock (UTC). MM_NOW_UTC overrides it for local tests only."""
+    import os
+    ov = os.environ.get("MM_NOW_UTC")
+    if ov:
+        return datetime.fromisoformat(ov.replace("Z", "+00:00")).astimezone(UTC)
+    return datetime.now(UTC)
+
+def parse_instant(v):
+    """Stored stamps are ISO Z now; legacy naive stamps were PKT-local."""
+    dt = datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=PKT)
+    return dt.astimezone(UTC)
+
+def iso_z(dt):
+    return dt.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def time_tag(dt):
+    """Machine-readable UTC stamp; JS rewrites it to the visitor's clock."""
+    txt = dt.astimezone(UTC).strftime("%B %d, %Y at %I:%M %p UTC")
+    return f'<time datetime="{iso_z(dt)}" data-local>{txt}</time>'
+
+LOCAL_TIME_JS = """<script>
+document.querySelectorAll("time[data-local]").forEach(function(t){
+  var d = new Date(t.getAttribute("datetime"));
+  if (!isNaN(d)) {
+    var mon = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getMonth()];
+    var h = d.getHours(), ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12;
+    var m = ("0" + d.getMinutes()).slice(-2);
+    t.textContent = mon + " " + d.getDate() + ", " + h + ":" + m + " " + ap + " your time";
+  }
+});
+</script>"""
 
 SITE = "https://matchmastergifts.com"
 BRAND = "Match Master Gifts"
@@ -31,11 +67,11 @@ def fmt_date(d):
     return datetime.strptime(d, "%Y-%m-%d").strftime("%B %d, %Y")
 
 def _as_pkt(dt):
-    # Stored timestamps are PKT-local naive ("YYYY-MM-DDTHH:MM"); make them
-    # tz-aware so arithmetic against the aware `now` doesn't raise TypeError.
+    # Stored timestamps are ISO Z now; legacy naive stamps were PKT-local.
+    # Return the instant in UTC so arithmetic against `now` stays exact.
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=PKT)
-    return dt
+    return dt.astimezone(UTC)
 
 def rel_hours(checked_at, now):
     try:
@@ -191,13 +227,12 @@ def link_card(l, now, chip=""):
 
 def build():
     data = json.loads(DATA.read_text())
-    now = datetime.now(PKT)
+    now = now_utc()
     days = data.get("days", [])
     updated = data.get("updated", "")
 
     try:
-        upd_dt = datetime.fromisoformat(updated)
-        upd_str = upd_dt.strftime("%B %d, %Y at %I:%M %p PKT")
+        upd_str = time_tag(parse_instant(updated))
     except Exception:
         upd_str = esc(updated)
 
@@ -220,24 +255,36 @@ def build():
     # Daily status line (user decision 2026-10-06): honest freshness signal.
     # New drops today -> celebrate; otherwise say so plainly + re-verified count.
     today_str = now.strftime("%Y-%m-%d")
-    date_short = now.strftime("%b %-d")
-    new_today = len(days[0].get("links", [])) if days and days[0].get("date") == today_str else 0
+    # Headline follows the newest drop batch (UTC): the date switches only
+    # when the new UTC day's first link publishes, never to an empty block.
+    def _pdate(l):
+        try:
+            return parse_instant(l.get("posted_at", "")).strftime("%Y-%m-%d")
+        except Exception:
+            return ""
+    batch_date = max((_pdate(l) for l in live_links), default="")
+    if not batch_date and all_links:
+        batch_date = max((_pdate(l) for l in all_links), default=today_str)
+    batch_is_today = batch_date == today_str
+    batch_links = [l for l in live_links if _pdate(l) == batch_date]
+    new_today = len(batch_links) if batch_is_today else 0
+    batch_short = (datetime.strptime(batch_date, "%Y-%m-%d").strftime("%b %-d")
+                   if batch_date else now.strftime("%b %-d"))
     # Count only links actually re-checked today and still live — not expired
     # buckets whose last_status is merely stale-ok (fix 2026-10-06: was counting
     # the expired Sep 28 link, printing "2 active links re-verified").
-    n_reverified = sum(1 for d in days for l in d.get("links", [])
-                       if (l.get("checked_at") or "").startswith(today_str)
-                       and l.get("last_status") == "ok"
-                       and expiry_note(l.get("posted_at", ""), now)[0] != "expired")
-    if new_today:
+    n_reverified = sum(1 for l in live_links
+                       if _pdate({"posted_at": l.get("checked_at", "")}) == today_str
+                       and l.get("last_status") == "ok")
+    if batch_is_today and new_today:
         status_line = (f"\U0001f381 {new_today} new gift{'s' if new_today > 1 else ''} "
-                       f"added today ({date_short}) \u2014 claim fast, they expire!")
-    elif n_reverified:
-        status_line = (f"\U0001f4c5 {date_short}: No new drops today \u2014 "
-                       f"{n_reverified} active link{'s' if n_reverified != 1 else ''} re-verified \u2713 this morning.")
+                       f"dropped today ({batch_short}) \u2014 claim fast, they expire!")
+    elif n_live:
+        status_line = (f"\U0001f4c5 Latest gifts ({batch_short}) \u2014 no new drop yet today \u00b7 "
+                       f"{n_live} link{'s' if n_live != 1 else ''} still live, re-verified \u2713 around the clock.")
     else:
-        status_line = (f"\U0001f4c5 {date_short}: No new drops today \u2014 "
-                       f"the last batch has expired. Check back after the next official post.")
+        status_line = (f"\U0001f4c5 Latest gifts ({batch_short}) \u2014 the last batch has expired. "
+                       f"Check back after the next official post.")
 
     if live_links:
         today_block = "\n".join(link_card(l, now, date_chip(l, now)) for l in live_links)
@@ -246,7 +293,7 @@ def build():
     else:
         today_head = ""
         today_block = """<div class="empty">Today's links are being checked right now.<br>
-        New verified links appear here every morning. Check back soon.</div>"""
+        New verified links appear here as official drops land. Check back soon.</div>"""
 
     # History below the fold = EXPIRED links only (transparency). Live links
     # from every bucket already appear as full boxes in "Live Now" above —
@@ -275,42 +322,30 @@ def build():
     # Past drop-days provable from links.json buckets are seeded; past
     # zero-days are NEVER invented — the log simply accumulates from today.
     log_path = ROOT / "data" / "status-log.json"
-    try:
-        slog = json.loads(log_path.read_text())
-    except Exception:
-        slog = {"entries": []}
-    entries = {e["date"]: e for e in slog.get("entries", []) if e.get("date")}
-    # Seed by each link's own posted date (bucket dates are collection days
-    # and can lag the real drop day by one).
+    # Daily Gift Log = real drop days only (UTC), derived from the buckets
+    # on every build; the newest drop day carries the current live total.
     drop_days = {}
     for l in all_links:
-        pd = (l.get("posted_at", "") or "")[:10]
+        pd = _pdate(l)
         if pd:
             drop_days[pd] = drop_days.get(pd, 0) + 1
-    for pd, cnt in drop_days.items():
-        if pd not in entries:
-            entries[pd] = {"date": pd, "new": cnt}
-    entries[today_str] = {"date": today_str, "new": new_today, "live": n_live}
-    ordered = [entries[k] for k in sorted(entries, reverse=True)][:30]
+    ordered = [{"date": pd, "new": drop_days[pd]}
+               for pd in sorted(drop_days, reverse=True)][:30]
+    if ordered:
+        ordered[0]["live"] = n_live
     log_path.write_text(json.dumps({"entries": ordered}, indent=1))
     log_lines = ""
     for e in ordered[:7]:
         ds = fmt_date(e["date"])
         plural = "s" if e.get("new") != 1 else ""
-        if e.get("new"):
-            tail = (f" · {e['live']} link{'s' if e.get('live') != 1 else ''} live"
-                    if "live" in e else "")
-            log_lines += (f'<div class="logline"><b>{esc(ds)}</b> — 🎁 '
-                          f'{e["new"]} new gift{plural} dropped{tail}</div>')
-        else:
-            tail = (f" · {e['live']} link{'s' if e.get('live') != 1 else ''} still live (checked today)"
-                    if "live" in e else "")
-            log_lines += (f'<div class="logline"><b>{esc(ds)}</b> — '
-                          f'No new official drop today{tail}</div>')
+        tail = (f" · {e['live']} link{'s' if e.get('live') != 1 else ''} live"
+                if "live" in e else "")
+        log_lines += (f'<div class="logline"><b>{esc(ds)}</b> — 🎁 '
+                      f'{e["new"]} new gift{plural} dropped{tail}</div>')
     log_block = ('<section class="logbox"><h2>📅 Daily Gift Log</h2>' + log_lines +
                  '<p style="font-size:.8rem;color:var(--mut);margin-top:8px">We check the '
-                 'official Match Masters posts every day — drop days and quiet days are '
-                 'both recorded here.</p></section>')
+                 'official Match Masters posts around the clock. This log records '
+                 'each day new gifts dropped.</p></section>')
 
     faq_html = "\n".join(
         f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in FAQ)
@@ -320,7 +355,7 @@ def build():
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
 
-    title = f"Match Masters Free Gifts Today ({now.strftime('%b %-d')}) \u2013 Verified Links"
+    title = f"Match Masters Free Gifts Today ({batch_short}) \u2013 Verified Links"
     desc = ("Claim today's verified Match Masters free gift links. Every link is checked before publishing, "
             "with reward amounts and expiry times shown. Updated daily.")
 
@@ -353,8 +388,10 @@ def build():
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITE}/og-image.jpg">
-<meta property="article:modified_time" content="{esc(updated)}">
+<meta property="article:modified_time" content="{iso_z(now)}">
+<meta property="og:updated_time" content="{iso_z(now)}">
 <style>{CSS}</style>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebPage","name":"Match Masters Free Gifts","url":"{SITE}/","dateModified":"{iso_z(now)}"}}</script>
 <script type="application/ld+json">{json.dumps(faq_ld)}</script>
 <script type="application/ld+json">{json.dumps(ORG_LD)}</script>
 </head>
@@ -408,8 +445,10 @@ def build():
 <p class="disc">{BRAND} is an independent fan site. Not affiliated with Candivore or Match Masters. All gift links come from the game's official posts.</p>
 <p class="disc">© 2026 {BRAND}</p>
 </div></footer>
+{LOCAL_TIME_JS}
 </body>
 </html>"""
+    assert page.count('"@type": "FAQPage"') == 1, "homepage FAQPage count != 1"
     OUT.write_text(page)
     print(f"built {OUT} ({len(page)} bytes, {n_live} live links)")
     inject_guides(now, days)
@@ -459,7 +498,12 @@ def inject_guides(now, days):
         all_mixed = bool(cards) and all(unclassified(l) for l in cards)
         if cards:
             today_str = now.strftime("%Y-%m-%d")
-            all_today = all((l.get("posted_at", "") or "")[:10] == today_str for l in cards)
+            def _pd(l):
+                try:
+                    return parse_instant(l.get("posted_at", "")).strftime("%Y-%m-%d")
+                except Exception:
+                    return ""
+            all_today = all(_pd(l) == today_str for l in cards)
             if all_mixed:
                 heading = ("\U0001f381 Today\u2019s verified free gift links"
                            if all_today else
@@ -478,7 +522,8 @@ def inject_guides(now, days):
                      ' links right now — see <a href="/">today\u2019s full gift list</a>.</p></div>')
         html = inject_block(html, marker, block)
         html = inject_block(html, "GUIDE-UPDATED",
-                            f"Last updated: {fmt_date(now.strftime('%Y-%m-%d'))} — links refresh every morning.")
+                            f"Last updated: {fmt_date(now.strftime('%Y-%m-%d'))} — links are checked around the clock.")
+        assert html.count('"@type": "FAQPage"') == 1, f"{fname} FAQPage count != 1"
         fp.write_text(html)
         print(f"injected {len(cards)} {noun} link(s) into {fname}")
 
@@ -712,7 +757,7 @@ def key_card(k, now):
 def build_keys_page():
     """Render reward-keys/index.html from data/keys.json."""
     data = json.loads((ROOT / "data" / "keys.json").read_text())
-    now = datetime.now(PKT)
+    now = now_utc()
     keys = [k for k in data.get("keys", []) if k.get("status") == "active"]
     expired = [k for k in data.get("keys", []) if k.get("status") != "active"]
 
@@ -735,8 +780,7 @@ def build_keys_page():
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in KEYS_FAQ]}
 
     try:
-        upd_dt = datetime.fromisoformat(data.get("updated", ""))
-        upd_str = upd_dt.strftime("%B %d, %Y at %I:%M %p PKT")
+        upd_str = time_tag(parse_instant(data.get("updated", "")))
     except Exception:
         upd_str = esc(data.get("updated", ""))
 
@@ -771,7 +815,9 @@ def build_keys_page():
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITE}/og-image.jpg">
+<meta property="og:updated_time" content="{iso_z(now)}">
 <style>{KEYS_CSS}</style>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebPage","name":"Match Masters Reward Keys","url":"{SITE}/reward-keys/","dateModified":"{iso_z(now)}"}}</script>
 <script type="application/ld+json">{json.dumps(faq_ld)}</script>
 <script type="application/ld+json">{json.dumps(ORG_LD)}</script>
 </head>
@@ -819,8 +865,10 @@ def build_keys_page():
 <p class="disc">{BRAND} is an independent fan site. Not affiliated with Candivore or Match Masters. Keys are published only after being spotted on the game's official channels.</p>
 <p class="disc">© 2026 {BRAND}</p>
 </div></footer>
+{LOCAL_TIME_JS}
 </body>
 </html>"""
+    assert page.count('"@type": "FAQPage"') == 1, "reward-keys FAQPage count != 1"
     outp = ROOT / "reward-keys" / "index.html"
     outp.parent.mkdir(parents=True, exist_ok=True)
     outp.write_text(page)
@@ -840,6 +888,8 @@ def build_booster_pages():
     build_sitemap([b["slug"] for b in boosters])
 
 def build_sitemap(booster_slugs):
+    build_date = now_utc().strftime("%Y-%m-%d")
+    dynamic = {"/", "/reward-keys/", "/free-boosters/", "/free-coins/"}
     static = [
         ("/", "daily", "1.0"),
         ("/reward-keys/", "daily", "0.9"),
@@ -859,7 +909,9 @@ def build_sitemap(booster_slugs):
         ("/terms/", "yearly", "0.3"),
     ]
     urls = "".join(
-        f'  <url><loc>{SITE}{p}</loc><changefreq>{f}</changefreq><priority>{pr}</priority></url>\n'
+        f'  <url><loc>{SITE}{p}</loc>'
+        + (f'<lastmod>{build_date}</lastmod>' if p in dynamic else '')
+        + f'<changefreq>{f}</changefreq><priority>{pr}</priority></url>\n'
         for p, f, pr in static)
     for s in booster_slugs:
         urls += (f'  <url><loc>{SITE}/{s}/</loc>'
