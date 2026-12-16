@@ -1,6 +1,46 @@
 {
   "keys": [
     {
+      "key": "XmasSticker",
+      "reward": "Stickers",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:56Z",
+      "status": "active",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
+      "key": "PowerPerk",
+      "reward": "Perks",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:56Z",
+      "status": "active",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
+      "key": "ProtectPu",
+      "reward": "Booster Shield",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:55Z",
+      "status": "active",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
+      "key": "DiscordGold",
+      "reward": "Gold Sticker",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:55Z",
+      "status": "active",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
       "key": "DiscordUFO",
       "reward": "Coins",
       "source": "official reward key",
@@ -201,5 +241,5 @@
       "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
     }
   ],
-  "updated": "2026-12-16T04:19:55Z"
+  "updated": "2026-12-16T19:02:56Z"
 }
