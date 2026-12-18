@@ -1,255 +1,255 @@
 {
- "keys": [
-  {
-   "key": "Special",
-   "reward": "Spin",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-17T07:00:00Z",
-   "spotted_at": "2026-12-17T20:32:36Z",
-   "status": "active",
-   "notes": "Checked Dec 17. Keys can cap out without notice."
-  },
-  {
-   "key": "XmasSticker",
-   "reward": "Stickers",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-16T07:00:00Z",
-   "spotted_at": "2026-12-16T19:02:56Z",
-   "status": "expired",
-   "notes": "Checked Dec 16. Keys can cap out without notice."
-  },
-  {
-   "key": "PowerPerk",
-   "reward": "Perks",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-16T07:00:00Z",
-   "spotted_at": "2026-12-16T19:02:56Z",
-   "status": "expired",
-   "notes": "Checked Dec 16. Keys can cap out without notice."
-  },
-  {
-   "key": "ProtectPu",
-   "reward": "Booster Shield",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-16T07:00:00Z",
-   "spotted_at": "2026-12-16T19:02:55Z",
-   "status": "expired",
-   "notes": "Checked Dec 16. Keys can cap out without notice."
-  },
-  {
-   "key": "DiscordGold",
-   "reward": "Gold Sticker",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-16T07:00:00Z",
-   "spotted_at": "2026-12-16T19:02:55Z",
-   "status": "active",
-   "notes": "Checked Dec 16. Keys can cap out without notice."
-  },
-  {
-   "key": "DiscordUFO",
-   "reward": "Coins",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-09T07:00:00Z",
-   "spotted_at": "2026-12-09T19:06:00Z",
-   "status": "expired",
-   "notes": "Checked Dec 11. Keys can cap out without notice."
-  },
-  {
-   "key": "Yulempics",
-   "reward": "Booster Shield",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-07T07:00:00Z",
-   "spotted_at": "2026-12-07T19:01:00Z",
-   "status": "expired",
-   "notes": "Checked Dec 11. Keys can cap out without notice."
-  },
-  {
-   "key": "DISCORDFROG",
-   "reward": "Coins",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-02T07:00:00Z",
-   "spotted_at": "2026-12-02T18:57:00Z",
-   "status": "expired",
-   "notes": "Checked Dec 4. Keys can cap out without notice."
-  },
-  {
-   "key": "young",
-   "reward": "Booster Box",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-12-02T07:00:00Z",
-   "spotted_at": "2026-12-02T12:54:00Z",
-   "status": "expired",
-   "notes": "Checked Dec 6. Keys can cap out without notice."
-  },
-  {
-   "key": "DISCORDSURPRISE",
-   "reward": "Coins",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-30T07:00:00Z",
-   "spotted_at": "2026-11-30T18:56:00Z",
-   "status": "expired",
-   "notes": "Checked Dec 1. Keys can cap out without notice."
-  },
-  {
-   "key": "SPINTALK",
-   "reward": "Lucky Spin",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-30T07:00:00Z",
-   "spotted_at": "2026-11-30T18:56:00Z",
-   "status": "expired",
-   "notes": "Checked Dec 1. Keys can cap out without notice."
-  },
-  {
-   "key": "RICHWELCOME",
-   "reward": "Free Stickers",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-25T07:00:00Z",
-   "spotted_at": "2026-11-25T18:57:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 25. Keys can cap out without notice."
-  },
-  {
-   "key": "JELLYENDSTREAM",
-   "reward": "Free Coins",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-25T07:00:00Z",
-   "spotted_at": "2026-11-25T18:57:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 25. Keys can cap out without notice."
-  },
-  {
-   "key": "FrogLiveEnd",
-   "reward": "Free Coins",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-18T07:00:00Z",
-   "spotted_at": "2026-11-18T18:54:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 20. Keys can cap out without notice."
-  },
-  {
-   "key": "Fresh",
-   "reward": "Free Spin",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-15T07:00:00Z",
-   "spotted_at": "2026-11-15T15:05:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 18. Keys can cap out without notice."
-  },
-  {
-   "key": "JellyDessert",
-   "reward": "",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-11T07:00:00Z",
-   "spotted_at": "2026-11-14T13:01:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 16. Keys can cap out without notice."
-  },
-  {
-   "key": "Surpriseendstream",
-   "reward": "",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-11T07:00:00Z",
-   "spotted_at": "2026-11-11T23:04:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 13. Keys can cap out without notice."
-  },
-  {
-   "key": "Master",
-   "reward": "Free Booster Shield",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-09T07:00:00Z",
-   "spotted_at": "2026-11-09T23:22:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 12. Keys can cap out without notice."
-  },
-  {
-   "key": "FinalsSticker",
-   "reward": "Free Gold Sticker",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-05T07:00:00Z",
-   "spotted_at": "2026-11-05T19:03:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 11. Keys can cap out without notice."
-  },
-  {
-   "key": "OutFitSemi",
-   "reward": "Free Outfit",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-05T07:00:00Z",
-   "spotted_at": "2026-11-05T19:03:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 11. Keys can cap out without notice."
-  },
-  {
-   "key": "SemiShield",
-   "reward": "Free Booster Shield",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-05T07:00:00Z",
-   "spotted_at": "2026-11-05T19:03:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 11. Keys can cap out without notice."
-  },
-  {
-   "key": "Monster",
-   "reward": "Free Boosters Box",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-11-02T07:00:00Z",
-   "spotted_at": "2026-11-02T12:52:00Z",
-   "status": "expired",
-   "notes": "Checked Nov 2. Keys can cap out without notice."
-  },
-  {
-   "key": "HappyBoonana",
-   "reward": "Free Coins",
-   "source": "official reward key",
-   "source_url": "https://matchmastergifts.com/reward-keys/",
-   "posted_at": "2026-10-28T07:00:00Z",
-   "spotted_at": "2026-10-29T16:34:00Z",
-   "status": "expired",
-   "notes": "Checked Oct 29. Keys can cap out without notice \u2014 sibling keys from this same drop were already spent the same day, so claim fast."
-  },
-  {
-   "key": "SPOOKY",
-   "reward": "",
-   "source": "official X post",
-   "source_url": "https://x.com/match_masters/status/2109569702603489461",
-   "posted_at": "2026-10-12T08:59:00Z",
-   "spotted_at": "2026-10-12T09:04:00Z",
-   "status": "expired",
-   "notes": "This week's Reward Key hidden in the official X post image (word written in the cauldron); post says claim your rewards \u2014 reward amount not stated in post"
-  },
-  {
-   "key": "MANOR10",
-   "reward": "10% OFF at the official store",
-   "source": "official WhatsApp channel",
-   "source_url": "https://whatsapp.com/channel/0029VbBSEJ36hENtx5BR7b1x",
-   "posted_at": "2026-10-08T09:26:00Z",
-   "spotted_at": "2026-10-09T22:43:00Z",
-   "status": "expired",
-   "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
-  }
- ],
- "updated": "2026-12-17T20:32:36Z"
+  "keys": [
+    {
+      "key": "Special",
+      "reward": "Spin",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-17T07:00:00Z",
+      "spotted_at": "2026-12-17T20:32:36Z",
+      "status": "active",
+      "notes": "Checked Dec 17. Keys can cap out without notice."
+    },
+    {
+      "key": "XmasSticker",
+      "reward": "Stickers",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:56Z",
+      "status": "expired",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
+      "key": "PowerPerk",
+      "reward": "Perks",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:56Z",
+      "status": "expired",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
+      "key": "ProtectPu",
+      "reward": "Booster Shield",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:55Z",
+      "status": "expired",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
+      "key": "DiscordGold",
+      "reward": "Gold Sticker",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-16T07:00:00Z",
+      "spotted_at": "2026-12-16T19:02:55Z",
+      "status": "active",
+      "notes": "Checked Dec 16. Keys can cap out without notice."
+    },
+    {
+      "key": "DiscordUFO",
+      "reward": "Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-09T07:00:00Z",
+      "spotted_at": "2026-12-09T19:06:00Z",
+      "status": "expired",
+      "notes": "Checked Dec 11. Keys can cap out without notice."
+    },
+    {
+      "key": "Yulempics",
+      "reward": "Booster Shield",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-07T07:00:00Z",
+      "spotted_at": "2026-12-07T19:01:00Z",
+      "status": "expired",
+      "notes": "Checked Dec 11. Keys can cap out without notice."
+    },
+    {
+      "key": "DISCORDFROG",
+      "reward": "Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-02T07:00:00Z",
+      "spotted_at": "2026-12-02T18:57:00Z",
+      "status": "expired",
+      "notes": "Checked Dec 4. Keys can cap out without notice."
+    },
+    {
+      "key": "young",
+      "reward": "Booster Box",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-02T07:00:00Z",
+      "spotted_at": "2026-12-02T12:54:00Z",
+      "status": "expired",
+      "notes": "Checked Dec 6. Keys can cap out without notice."
+    },
+    {
+      "key": "DISCORDSURPRISE",
+      "reward": "Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-30T07:00:00Z",
+      "spotted_at": "2026-11-30T18:56:00Z",
+      "status": "expired",
+      "notes": "Checked Dec 1. Keys can cap out without notice."
+    },
+    {
+      "key": "SPINTALK",
+      "reward": "Lucky Spin",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-30T07:00:00Z",
+      "spotted_at": "2026-11-30T18:56:00Z",
+      "status": "expired",
+      "notes": "Checked Dec 1. Keys can cap out without notice."
+    },
+    {
+      "key": "RICHWELCOME",
+      "reward": "Free Stickers",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-25T07:00:00Z",
+      "spotted_at": "2026-11-25T18:57:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 25. Keys can cap out without notice."
+    },
+    {
+      "key": "JELLYENDSTREAM",
+      "reward": "Free Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-25T07:00:00Z",
+      "spotted_at": "2026-11-25T18:57:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 25. Keys can cap out without notice."
+    },
+    {
+      "key": "FrogLiveEnd",
+      "reward": "Free Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-18T07:00:00Z",
+      "spotted_at": "2026-11-18T18:54:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 20. Keys can cap out without notice."
+    },
+    {
+      "key": "Fresh",
+      "reward": "Free Spin",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-15T07:00:00Z",
+      "spotted_at": "2026-11-15T15:05:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 18. Keys can cap out without notice."
+    },
+    {
+      "key": "JellyDessert",
+      "reward": "",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-11T07:00:00Z",
+      "spotted_at": "2026-11-14T13:01:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 16. Keys can cap out without notice."
+    },
+    {
+      "key": "Surpriseendstream",
+      "reward": "",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-11T07:00:00Z",
+      "spotted_at": "2026-11-11T23:04:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 13. Keys can cap out without notice."
+    },
+    {
+      "key": "Master",
+      "reward": "Free Booster Shield",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-09T07:00:00Z",
+      "spotted_at": "2026-11-09T23:22:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 12. Keys can cap out without notice."
+    },
+    {
+      "key": "FinalsSticker",
+      "reward": "Free Gold Sticker",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-05T07:00:00Z",
+      "spotted_at": "2026-11-05T19:03:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 11. Keys can cap out without notice."
+    },
+    {
+      "key": "OutFitSemi",
+      "reward": "Free Outfit",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-05T07:00:00Z",
+      "spotted_at": "2026-11-05T19:03:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 11. Keys can cap out without notice."
+    },
+    {
+      "key": "SemiShield",
+      "reward": "Free Booster Shield",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-05T07:00:00Z",
+      "spotted_at": "2026-11-05T19:03:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 11. Keys can cap out without notice."
+    },
+    {
+      "key": "Monster",
+      "reward": "Free Boosters Box",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-11-02T07:00:00Z",
+      "spotted_at": "2026-11-02T12:52:00Z",
+      "status": "expired",
+      "notes": "Checked Nov 2. Keys can cap out without notice."
+    },
+    {
+      "key": "HappyBoonana",
+      "reward": "Free Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-10-28T07:00:00Z",
+      "spotted_at": "2026-10-29T16:34:00Z",
+      "status": "expired",
+      "notes": "Checked Oct 29. Keys can cap out without notice — sibling keys from this same drop were already spent the same day, so claim fast."
+    },
+    {
+      "key": "SPOOKY",
+      "reward": "",
+      "source": "official X post",
+      "source_url": "https://x.com/match_masters/status/2109569702603489461",
+      "posted_at": "2026-10-12T08:59:00Z",
+      "spotted_at": "2026-10-12T09:04:00Z",
+      "status": "expired",
+      "notes": "This week's Reward Key hidden in the official X post image (word written in the cauldron); post says claim your rewards — reward amount not stated in post"
+    },
+    {
+      "key": "MANOR10",
+      "reward": "10% OFF at the official store",
+      "source": "official WhatsApp channel",
+      "source_url": "https://whatsapp.com/channel/0029VbBSEJ36hENtx5BR7b1x",
+      "posted_at": "2026-10-08T09:26:00Z",
+      "spotted_at": "2026-10-09T22:43:00Z",
+      "status": "expired",
+      "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
+    }
+  ],
+  "updated": "2026-12-18T00:27:34Z"
 }
