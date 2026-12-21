@@ -2,6 +2,31 @@
   "_note": "Daily data file. The collector script appends a new day object each morning with links found on official Match Masters posts. Expired days (>3 days) are dropped at build time.",
   "days": [
     {
+      "date": "2026-12-21",
+      "links": [
+        {
+          "url": "https://launch.matchmasters.com/l/p/uDQrlDkTMJo",
+          "label": "Free Tokens",
+          "amount": "",
+          "posted_at": "2026-12-21T07:00:00Z",
+          "checked_at": "2026-12-21T15:03:11Z",
+          "source": "official gift link",
+          "source_url": "https://launch.matchmasters.com/l/p/uDQrlDkTMJo",
+          "last_status": "ok"
+        },
+        {
+          "url": "https://launch.matchmasters.com/l/p/iq0zoCyrJOQ",
+          "label": "Free Stickers",
+          "amount": "",
+          "posted_at": "2026-12-21T07:00:00Z",
+          "checked_at": "2026-12-21T15:03:11Z",
+          "source": "official gift link",
+          "source_url": "https://launch.matchmasters.com/l/p/iq0zoCyrJOQ",
+          "last_status": "ok"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "links": [
         {
@@ -9,7 +34,7 @@
           "label": "Free Coins & Rumble",
           "amount": "",
           "posted_at": "2026-12-20T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/2WrjyErVO50",
           "last_status": "ok"
@@ -19,7 +44,7 @@
           "label": "Free Perks",
           "amount": "",
           "posted_at": "2026-12-20T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/PT-YxgcSN9o",
           "last_status": "ok"
@@ -29,7 +54,7 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2026-12-20T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/QieL3c6nJ9U",
           "last_status": "ok"
@@ -39,7 +64,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-20T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/uwRc93FuelE",
           "last_status": "ok"
@@ -49,7 +74,7 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-12-20T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/UBoTRqvX7kE",
           "last_status": "ok"
@@ -59,7 +84,7 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-12-20T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/GIBkoRe-wt4",
           "last_status": "ok"
@@ -69,7 +94,7 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2026-12-20T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/PzsjKFIUCV4",
           "last_status": "ok"
@@ -84,7 +109,7 @@
           "label": "Free Booster",
           "amount": "",
           "posted_at": "2026-12-19T04:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/ONEc7G4wlsQ",
           "last_status": "ok"
@@ -94,7 +119,7 @@
           "label": "Free Perks",
           "amount": "",
           "posted_at": "2026-12-19T04:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/uifm9f2SYio",
           "last_status": "ok"
@@ -104,7 +129,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-19T14:57:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/W7ITQRTBfT8",
           "last_status": "ok"
@@ -114,7 +139,7 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2026-12-19T15:55:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/5gXubgDnZQA",
           "last_status": "ok"
@@ -129,7 +154,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-18T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/iVyiBz3Y_pY",
           "last_status": "ok"
@@ -139,68 +164,13 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-12-18T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
+          "checked_at": "2026-12-21T15:03:11Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/jG7dME8IMGY",
           "last_status": "ok"
         }
       ]
-    },
-    {
-      "date": "2026-12-17",
-      "links": [
-        {
-          "url": "https://launch.matchmasters.com/l/p/11llcaQvps8",
-          "label": "Free Coins",
-          "amount": "",
-          "posted_at": "2026-12-17T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/11llcaQvps8",
-          "last_status": "ok"
-        },
-        {
-          "url": "https://launch.matchmasters.com/l/p/4IMHCFIPZkI",
-          "label": "Free Coins",
-          "amount": "",
-          "posted_at": "2026-12-17T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/4IMHCFIPZkI",
-          "last_status": "ok"
-        },
-        {
-          "url": "https://launch.matchmasters.com/l/p/QahYt8WUb8o",
-          "label": "Free Spin",
-          "amount": "",
-          "posted_at": "2026-12-17T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/QahYt8WUb8o",
-          "last_status": "ok"
-        },
-        {
-          "url": "https://launch.matchmasters.com/l/p/tqzOhhETusw",
-          "label": "Free Booster",
-          "amount": "",
-          "posted_at": "2026-12-17T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/tqzOhhETusw",
-          "last_status": "ok"
-        },
-        {
-          "url": "https://launch.matchmasters.com/l/p/rOPIE8bSi2Q",
-          "label": "Free Perks",
-          "amount": "",
-          "posted_at": "2026-12-17T07:00:00Z",
-          "checked_at": "2026-12-21T09:07:24Z",
-          "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/rOPIE8bSi2Q",
-          "last_status": "ok"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-21T09:07:41Z"
+  "updated": "2026-12-21T15:03:23Z"
 }
