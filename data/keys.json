@@ -1,6 +1,36 @@
 {
   "keys": [
     {
+      "key": "LuckyPu",
+      "reward": "Spin",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-23T07:00:00Z",
+      "spotted_at": "2026-12-23T19:01:28Z",
+      "status": "active",
+      "notes": "Checked Dec 23. Keys can cap out without notice."
+    },
+    {
+      "key": "500C",
+      "reward": "Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-23T07:00:00Z",
+      "spotted_at": "2026-12-23T19:01:28Z",
+      "status": "active",
+      "notes": "Checked Dec 23. Keys can cap out without notice."
+    },
+    {
+      "key": "DiscordCoins",
+      "reward": "Coins",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-23T07:00:00Z",
+      "spotted_at": "2026-12-23T19:01:28Z",
+      "status": "active",
+      "notes": "Checked Dec 23. Keys can cap out without notice."
+    },
+    {
       "key": "Winter",
       "reward": "Coins",
       "source": "official reward key",
@@ -261,5 +291,5 @@
       "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
     }
   ],
-  "updated": "2026-12-23T04:19:20Z"
+  "updated": "2026-12-23T19:01:28Z"
 }
