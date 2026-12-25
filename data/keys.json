@@ -1,6 +1,16 @@
 {
   "keys": [
     {
+      "key": "SECRETSANTA",
+      "reward": "",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-24T07:00:00Z",
+      "spotted_at": "2026-12-25T12:54:27Z",
+      "status": "active",
+      "notes": "Checked Dec 25. Keys can cap out without notice."
+    },
+    {
       "key": "LuckyPu",
       "reward": "Spin",
       "source": "official reward key",
@@ -291,5 +301,5 @@
       "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
     }
   ],
-  "updated": "2026-12-25T00:17:20Z"
+  "updated": "2026-12-25T12:54:27Z"
 }
