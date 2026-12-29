@@ -1,6 +1,36 @@
 {
   "keys": [
     {
+      "key": "FinalsGold",
+      "reward": "",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-29T07:00:00Z",
+      "spotted_at": "2026-12-29T18:59:59Z",
+      "status": "active",
+      "notes": "Checked Dec 29. Keys can cap out without notice."
+    },
+    {
+      "key": "FinalsOutfit",
+      "reward": "",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-29T07:00:00Z",
+      "spotted_at": "2026-12-29T18:59:59Z",
+      "status": "active",
+      "notes": "Checked Dec 29. Keys can cap out without notice."
+    },
+    {
+      "key": "FinalsShield",
+      "reward": "",
+      "source": "official reward key",
+      "source_url": "https://matchmastergifts.com/reward-keys/",
+      "posted_at": "2026-12-29T07:00:00Z",
+      "spotted_at": "2026-12-29T18:59:58Z",
+      "status": "active",
+      "notes": "Checked Dec 29. Keys can cap out without notice."
+    },
+    {
       "key": "Party",
       "reward": "Boosters",
       "source": "official reward key",
@@ -311,5 +341,5 @@
       "notes": "Halloween Manor promo code shared on the official WhatsApp channel; apply at matchmasters.com"
     }
   ],
-  "updated": "2026-12-29T04:11:57Z"
+  "updated": "2026-12-29T18:59:59Z"
 }
