@@ -23,6 +23,15 @@
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/F4snFVWuxJw",
           "last_status": "ok"
+        },
+        {
+          "url": "https://launch.matchmasters.com/l/p/J3KBi30WhHI",
+          "label": "Free Booster",
+          "amount": "",
+          "posted_at": "2027-01-01T15:30:00Z",
+          "checked_at": "2027-01-01T17:15:52Z",
+          "source": "official gift link",
+          "source_url": "https://launch.matchmasters.com/l/p/J3KBi30WhHI"
         }
       ]
     },
@@ -182,5 +191,5 @@
       ]
     }
   ],
-  "updated": "2027-01-01T14:58:57Z"
+  "updated": "2027-01-01T17:15:52Z"
 }
