@@ -9,18 +9,20 @@
           "label": "Free Tokens",
           "amount": "",
           "posted_at": "2027-01-01T13:56:00Z",
-          "checked_at": "2027-01-01T14:16:48Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/IFA5UMEyZ-8"
+          "source_url": "https://launch.matchmasters.com/l/p/IFA5UMEyZ-8",
+          "last_status": "ok"
         },
         {
           "url": "https://launch.matchmasters.com/l/p/F4snFVWuxJw",
-          "label": "Free Gift",
+          "label": "Free Booster",
           "amount": "",
           "posted_at": "2027-01-01T14:15:00Z",
-          "checked_at": "2027-01-01T14:52:12Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
-          "source_url": "https://launch.matchmasters.com/l/p/F4snFVWuxJw"
+          "source_url": "https://launch.matchmasters.com/l/p/F4snFVWuxJw",
+          "last_status": "ok"
         }
       ]
     },
@@ -32,7 +34,7 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-12-31T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/IxzUysCT7Kw",
           "last_status": "ok"
@@ -42,7 +44,7 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-12-31T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/r8KIR48jAfo",
           "last_status": "ok"
@@ -52,7 +54,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-31T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/WNcS5kWF7_o",
           "last_status": "ok"
@@ -62,7 +64,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-31T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/WoyxswBIn2s",
           "last_status": "ok"
@@ -77,7 +79,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-30T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/N-XIqsfur-c",
           "last_status": "ok"
@@ -87,7 +89,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-30T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/RJ6V2WSd-AE",
           "last_status": "ok"
@@ -97,7 +99,7 @@
           "label": "Free Spin",
           "amount": "",
           "posted_at": "2026-12-30T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/s5dQnuKFEAE",
           "last_status": "ok"
@@ -107,7 +109,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-30T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/1LL--EvkKDQ",
           "last_status": "ok"
@@ -117,7 +119,7 @@
           "label": "Free Gift",
           "amount": "",
           "posted_at": "2026-12-30T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/bBaEiOJNNK8",
           "last_status": "ok"
@@ -132,7 +134,7 @@
           "label": "Free Stickers",
           "amount": "",
           "posted_at": "2026-12-29T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/gR_CH99MepE",
           "last_status": "ok"
@@ -142,7 +144,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-29T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/jTctspO3ZIM",
           "last_status": "ok"
@@ -152,7 +154,7 @@
           "label": "Free Perks",
           "amount": "",
           "posted_at": "2026-12-29T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/TgYfcOf6hkE",
           "last_status": "ok"
@@ -162,7 +164,7 @@
           "label": "Free Coins",
           "amount": "",
           "posted_at": "2026-12-29T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/pd7Taa9M49g",
           "last_status": "ok"
@@ -172,7 +174,7 @@
           "label": "Free Spin",
           "amount": "",
           "posted_at": "2026-12-29T07:00:00Z",
-          "checked_at": "2027-01-01T09:03:29Z",
+          "checked_at": "2027-01-01T14:58:46Z",
           "source": "official gift link",
           "source_url": "https://launch.matchmasters.com/l/p/iRoI3mxSKqA",
           "last_status": "ok"
@@ -180,5 +182,5 @@
       ]
     }
   ],
-  "updated": "2027-01-01T14:52:12Z"
+  "updated": "2027-01-01T14:58:57Z"
 }
